@@ -34,68 +34,68 @@ function appendToDisplayForZero() {
     display.textContent += Buttons[0].textContent;
 }
 
-function appendToDisplayForOne() {
+const appendToDisplayForOne = () => {
     display.textContent += Buttons[1].textContent;
-}
+};
 
-function appendToDisplayForTwo() {
+const appendToDisplayForTwo = () => {
     display.textContent += Buttons[2].textContent;
-}
+};
 
-function appendToDisplayForThree() {
+const appendToDisplayForThree = () => {
     display.textContent += Buttons[3].textContent;
-}
+};
 
-function appendToDisplayForFour() {
+const appendToDisplayForFour = () => {
     display.textContent += Buttons[4].textContent;
-}
+};
 
-function appendToDisplayForFive() {
+const appendToDisplayForFive = () => {
     display.textContent += Buttons[5].textContent;
-}
+};
 
-function appendToDisplayForSix() {
+const appendToDisplayForSix = () => {
     display.textContent += Buttons[6].textContent;
-}
+};
 
-function appendToDisplayForSeven() {
+const appendToDisplayForSeven = () => {
     display.textContent += Buttons[7].textContent;
-}
+};
 
-function appendToDisplayForEight() {
+const appendToDisplayForEight = () => {
     display.textContent += Buttons[8].textContent;
-}
+};
 
-function appendToDisplayForNine() {
+const appendToDisplayForNine = () => {
     display.textContent += Buttons[9].textContent;
-}
+};
 
-function appendToDisplayForDecimal() {
+const appendToDisplayForDecimal = () => {
     display.textContent += OperatorButtons[0].textContent;
-}
+};
 
-function appendToDisplayForDivide() {
+const appendToDisplayForDivide = () => {
     display.textContent += OperatorButtons[1].textContent;
-}
+};
 
-function appendToDisplayForMultiply() {
+const appendToDisplayForMultiply = () => {
     display.textContent += OperatorButtons[2].textContent;
-}
+};
 
-function appendToDisplayForSubtract() {
+const appendToDisplayForSubtract = () => {
     display.textContent += OperatorButtons[3].textContent;
-}
+};
 
-function appendToDisplayForAdd() {
+const appendToDisplayForAdd = () => {
     display.textContent += OperatorButtons[4].textContent;
-}
+};
 
-function clearDisplay() {
+const clearDisplay = () => {
     display.textContent = '';
-}
+};  
 
-function calculateResult() {
-    
+const calculateResult = () => {
+
     if (display.textContent.includes("+")){
 
         let parts = display.textContent.split("+");
